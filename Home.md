@@ -4,5 +4,5 @@
 - Image Registration
 - Point Cloud
 - Point Cloud Registration
-    - Global registration
+    - [[Global registration]]
     - [[Local registration, Iterative Closest Point (ICP)]]
